@@ -1,0 +1,2 @@
+INSERT INTO Order_Items VALUES
+(5, 1001, 101, 0, 50000);
